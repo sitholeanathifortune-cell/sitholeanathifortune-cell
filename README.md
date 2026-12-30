@@ -1,6 +1,6 @@
 # Hi, I'm Anathi Fortune Sithole
 
-Founder of **HIVE.IX**, from Matatiele in the Eastern Cape, South Africa.
+Founder of **HIVE.IX**, South Africa.
 
 I build digital things: websites, Roblox games, AI tools, video and ads. I run HIVE.IX as my business and creator brand, SAV.
 
