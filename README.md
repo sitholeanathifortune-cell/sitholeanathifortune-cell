@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,100:ff2bd6&height=190&section=header&text=Anathi%20Sithole%20(SAV)&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Founder%20of%20HIVE.IX&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Anathi Sithole (SAV)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,100:ff2bd6&height=190&section=header&text=Anathi%20Sithole%20(SAV)&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Founder%20of%20HIVE.IX%20%7C%20Developer%20%7C%20Music%20Producer%20%26%20DJ&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Anathi Sithole (SAV)" />
 
 <a href="https://sitholeanathifortune-cell.github.io/HIVE.IX/"><img src="https://img.shields.io/badge/Website-HIVE.IX-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0820" alt="Website" /></a>
 <img src="https://img.shields.io/badge/Open%20to%20Remote%20Work-US%20%26%20UK-ff2bd6?style=for-the-badge&labelColor=0b0820" alt="Open to remote work" />
@@ -12,6 +12,8 @@
 
 I am Anathi Fortune Sithole (SAV), the founder of **HIVE.IX**. I build digital things for people and brands: websites, Roblox games, AI tools, video and ads. I run HIVE.IX as my business and I stream as **SAV**.
 
+I also **produce music and DJ** as SAV. You can find my music on [BandLab](https://www.bandlab.com/savageagent45).
+
 I like turning an idea into something real that people can open, use and enjoy.
 
 ## What I do
@@ -23,6 +25,7 @@ I like turning an idea into something real that people can open, use and enjoy.
 | **AI tools** | I help small businesses and creators use AI in their daily work. |
 | **Video and ads** | Short videos, ad ideas and social media content. |
 | **Streaming** | I set up multi platform streams with OBS to Twitch, YouTube and Kick. |
+| **Music and DJ** | I produce music on BandLab and DJ live. |
 
 ## Tools I use
 
@@ -33,6 +36,7 @@ I like turning an idea into something real that people can open, use and enjoy.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/OBS%20Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white" alt="OBS Studio" />
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+<img src="https://img.shields.io/badge/BandLab-FF5A1F?style=for-the-badge&logo=bandlab&logoColor=white" alt="BandLab" />
 </div>
 
 ## How I work
@@ -51,6 +55,7 @@ I keep my word on dates, I reply fast, and I ask questions when something is not
 - AI help for your business, like chatbots, content tools and automation.
 - Short videos, ad ideas and social media posts.
 - A multi platform stream setup with OBS, with your own scene, sound and overlays.
+- Music beats and tracks, and DJ sets for events and streams.
 
 ## Projects
 
@@ -79,6 +84,7 @@ An early idea for an AI manager for creators and accounts. In progress.
 <a href="https://www.instagram.com/prettyboysav33/"><img src="https://img.shields.io/badge/Instagram-prettyboysav33-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0b0820" alt="Instagram" /></a>
 <a href="https://www.tiktok.com/@prettyboysav33"><img src="https://img.shields.io/badge/TikTok-prettyboysav33-000000?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=0b0820" alt="TikTok" /></a>
 <a href="https://www.facebook.com/anathi.sithole/"><img src="https://img.shields.io/badge/Facebook-Anathi%20Sithole%20(SAV)-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0b0820" alt="Facebook" /></a>
+<a href="https://www.bandlab.com/savageagent45"><img src="https://img.shields.io/badge/BandLab-SAVAGEAGENT45-FF5A1F?style=for-the-badge&logo=bandlab&logoColor=white&labelColor=0b0820" alt="BandLab" /></a>
 </div>
 
 ## Work with me
