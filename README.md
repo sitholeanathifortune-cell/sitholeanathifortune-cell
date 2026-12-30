@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,100:ff2bd6&height=190&section=header&text=Anathi%20Sithole&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=Founder%20of%20HIVE.IX&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Anathi Sithole" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,100:ff2bd6&height=190&section=header&text=Anathi%20Sithole%20(SAV)&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Founder%20of%20HIVE.IX&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Anathi Sithole (SAV)" />
 
 <a href="https://sitholeanathifortune-cell.github.io/HIVE.IX/"><img src="https://img.shields.io/badge/Website-HIVE.IX-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0820" alt="Website" /></a>
 <img src="https://img.shields.io/badge/Open%20to%20Remote%20Work-US%20%26%20UK-ff2bd6?style=for-the-badge&labelColor=0b0820" alt="Open to remote work" />
@@ -10,7 +10,7 @@
 
 ## About me
 
-I am Anathi Fortune Sithole, the founder of **HIVE.IX**. I build digital things for people and brands: websites, Roblox games, AI tools, video and ads. I run HIVE.IX as my business and I stream as **SAV**.
+I am Anathi Fortune Sithole (SAV), the founder of **HIVE.IX**. I build digital things for people and brands: websites, Roblox games, AI tools, video and ads. I run HIVE.IX as my business and I stream as **SAV**.
 
 I like turning an idea into something real that people can open, use and enjoy.
 
@@ -78,7 +78,7 @@ An early idea for an AI manager for creators and accounts. In progress.
 <a href="https://www.twitch.tv/prettyboysav33"><img src="https://img.shields.io/badge/Twitch-prettyboysav33-9146FF?style=for-the-badge&logo=twitch&logoColor=white&labelColor=0b0820" alt="Twitch" /></a>
 <a href="https://www.instagram.com/prettyboysav33/"><img src="https://img.shields.io/badge/Instagram-prettyboysav33-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0b0820" alt="Instagram" /></a>
 <a href="https://www.tiktok.com/@prettyboysav33"><img src="https://img.shields.io/badge/TikTok-prettyboysav33-000000?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=0b0820" alt="TikTok" /></a>
-<a href="https://www.facebook.com/anathi.sithole/"><img src="https://img.shields.io/badge/Facebook-Anathi%20Sithole-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0b0820" alt="Facebook" /></a>
+<a href="https://www.facebook.com/anathi.sithole/"><img src="https://img.shields.io/badge/Facebook-Anathi%20Sithole%20(SAV)-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0b0820" alt="Facebook" /></a>
 </div>
 
 ## Work with me
