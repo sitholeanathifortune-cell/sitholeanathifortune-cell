@@ -46,13 +46,6 @@ An early idea for an AI manager for creators and accounts. In progress.
 
 [Code](https://github.com/sitholeanathifortune-cell/Xanix.AI)
 
-## GitHub at a glance
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sitholeanathifortune-cell&show_icons=true&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=eafcff&bg_color=0b0820" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sitholeanathifortune-cell&layout=compact&hide_border=true&title_color=00f0ff&text_color=eafcff&bg_color=0b0820" height="150" alt="Top languages" />
-</div>
-
 ## Find me
 
 <div align="center">
