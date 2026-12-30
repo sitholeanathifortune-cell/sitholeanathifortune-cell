@@ -4,6 +4,7 @@
 <a href="https://sitholeanathifortune-cell.github.io/HIVE.IX/"><img src="https://img.shields.io/badge/Website-HIVE.IX-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0820" alt="Website" /></a>
 <img src="https://img.shields.io/badge/Open%20to%20Remote%20Work-US%20%26%20UK-ff2bd6?style=for-the-badge&labelColor=0b0820" alt="Open to remote work" />
 <a href="mailto:sitholeanathifortune@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ffe600?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0820" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=sitholeanathifortune-cell&style=for-the-badge&color=8a5cff&label=Profile%20views" alt="Profile views" />
 
 </div>
 
@@ -34,6 +35,23 @@ I like turning an idea into something real that people can open, use and enjoy.
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
 </div>
 
+## How I work
+
+1. **Talk.** You tell me what you need and who it is for.
+2. **Plan.** I send you a clear plan, a price and a date.
+3. **Build.** I build it and show you progress along the way.
+4. **Deliver.** You get the finished work, and I help you get it online or live.
+
+I keep my word on dates, I reply fast, and I ask questions when something is not clear.
+
+## What I can help you with
+
+- A website or landing page for your business or brand.
+- A Roblox game or a Roblox stream setup.
+- AI help for your business, like chatbots, content tools and automation.
+- Short videos, ad ideas and social media posts.
+- A multi platform stream setup with OBS, with your own scene, sound and overlays.
+
 ## Projects
 
 ### HIVE.IX
@@ -45,6 +63,13 @@ My main project. A live website for all of my services, with a neon animated des
 An early idea for an AI manager for creators and accounts. In progress.
 
 [Code](https://github.com/sitholeanathifortune-cell/Xanix.AI)
+
+## GitHub activity
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sitholeanathifortune-cell&theme=github_dark" alt="GitHub profile summary" />
+<img src="https://streak-stats.demolab.com?user=sitholeanathifortune-cell&theme=dark&hide_border=true&background=0b0820&ring=00f0ff&fire=ff2bd6&currStreakLabel=00f0ff" alt="GitHub streak" />
+</div>
 
 ## Find me
 
@@ -58,6 +83,10 @@ An early idea for an AI manager for creators and accounts. In progress.
 
 ## Work with me
 
-I am open to remote work and freelance projects with companies and clients in the US and UK.
+I am open to full time remote work and freelance projects with companies and clients in the US and UK.
 
-Email me at **sitholeanathifortune@gmail.com** or send a message on my website.
+Have a project or a role in mind? Email me at **sitholeanathifortune@gmail.com** or send a message on [my website](https://sitholeanathifortune-cell.github.io/HIVE.IX/). I will get back to you as soon as I can.
+
+<div align="center">
+<a href="mailto:sitholeanathifortune@gmail.com"><img src="https://img.shields.io/badge/Let's%20work%20together-Email%20me-00f0ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0820" alt="Email me" /></a>
+</div>
